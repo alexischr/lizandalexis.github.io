@@ -26,12 +26,6 @@
        "h": 1600
       },
       {
-       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-2",
-       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-2.jpeg",
-       "w": 1200,
-       "h": 1600
-      },
-      {
        "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-8-PM",
        "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-8-PM.mp4",
        "w": 1024,
@@ -129,6 +123,12 @@
        "h": 4027
       },
       {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-4",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-4.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
        "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0801",
        "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0801.jpg",
        "w": 5911,
@@ -175,41 +175,6 @@
        "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0830.jpg",
        "w": 5297,
        "h": 3531
-      }
-     ]
-    },
-    {
-     "title": "Ceremony",
-     "folder": "Ceremony",
-     "photos": []
-    },
-    {
-     "title": "Cocktail Hour",
-     "folder": "Cocktail Hour",
-     "photos": []
-    },
-    {
-     "title": "Formal portraits",
-     "folder": "Couples Portraits",
-     "photos": []
-    },
-    {
-     "title": "First dances",
-     "photos": []
-    },
-    {
-     "title": "Speeches",
-     "photos": []
-    },
-    {
-     "title": "Party time",
-     "folder": "Reception",
-     "photos": [
-      {
-       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-4",
-       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-4.jpeg",
-       "w": 1200,
-       "h": 1600
       },
       {
        "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0833",
@@ -282,7 +247,13 @@
        "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0866.jpg",
        "w": 5969,
        "h": 3979
-      },
+      }
+     ]
+    },
+    {
+     "title": "Ceremony",
+     "folder": "Ceremony",
+     "photos": [
       {
        "id": "boston-Ceremony-Liz-Alexis_Ceremony_0188",
        "original": "boston-Ceremony-Liz-Alexis_Ceremony_0188.jpg",
@@ -858,7 +829,13 @@
        "original": "boston-Ceremony-Liz-Alexis_Ceremony_0572.jpg",
        "w": 5820,
        "h": 3880
-      },
+      }
+     ]
+    },
+    {
+     "title": "Cocktail Hour",
+     "folder": "Cocktail Hour",
+     "photos": [
       {
        "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0578",
        "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0578.jpg",
@@ -942,7 +919,13 @@
        "original": "boston-Formals-Liz-Alexis_Formals_1354.jpg",
        "w": 5308,
        "h": 3539
-      },
+      }
+     ]
+    },
+    {
+     "title": "Formal portraits",
+     "folder": "Couples Portraits",
+     "photos": [
       {
        "id": "boston-Formals-Liz-Alexis_Formals_1326",
        "original": "boston-Formals-Liz-Alexis_Formals_1326.jpg",
@@ -1170,7 +1153,12 @@
        "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0711.jpg",
        "w": 2401,
        "h": 1601
-      },
+      }
+     ]
+    },
+    {
+     "title": "First dances",
+     "photos": [
       {
        "id": "boston-Reception-Liz-Alexis_Reception_0868",
        "original": "boston-Reception-Liz-Alexis_Reception_0868.jpg",
@@ -1344,7 +1332,12 @@
        "original": "boston-Reception-Liz-Alexis_Reception_0963.jpg",
        "w": 5031,
        "h": 3354
-      },
+      }
+     ]
+    },
+    {
+     "title": "Speeches",
+     "photos": [
       {
        "id": "boston-Reception-Liz-Alexis_Reception_0967",
        "original": "boston-Reception-Liz-Alexis_Reception_0967.jpg",
@@ -1470,7 +1463,13 @@
        "original": "boston-Reception-Liz-Alexis_Reception_1091.jpg",
        "w": 5360,
        "h": 3573
-      },
+      }
+     ]
+    },
+    {
+     "title": "Party time",
+     "folder": "Reception",
+     "photos": [
       {
        "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-3-PM",
        "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-3-PM.mp4",
@@ -1581,17 +1580,17 @@
        "h": 4008
       },
       {
-       "id": "boston-Reception-Liz-Alexis_Reception_1158",
-       "original": "boston-Reception-Liz-Alexis_Reception_1158.jpg",
-       "w": 4333,
-       "h": 2889
-      },
-      {
        "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-37-PM",
        "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-37-PM.mp4",
        "w": 464,
        "h": 832,
        "video": true
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1158",
+       "original": "boston-Reception-Liz-Alexis_Reception_1158.jpg",
+       "w": 4333,
+       "h": 2889
       },
       {
        "id": "boston-Reception-Liz-Alexis_Reception_1159-Copy1",
@@ -2198,6 +2197,12 @@
       {
        "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM",
        "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-2",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-2.jpeg",
        "w": 1200,
        "h": 1600
       }
