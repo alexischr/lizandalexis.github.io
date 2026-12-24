@@ -84,6 +84,8 @@ dialog[open] { display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
 .stage button:focus-visible { outline-color: #fff; }
 #prev { left: 12px; } #next { right: 12px; } #close { top: 12px; left: 12px; }
 .side { padding: 20px; overflow-y: auto; height: 100dvh; }
+.keys { display: none; margin: 14px 0 0; padding: 0; color: var(--ink); font-size: 13px; line-height: 1.5; }
+@media (hover: hover) and (pointer: fine) and (min-width: 761px) { .keys { display: block; } }
 #emojis { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0; }
 #emojis button { min-width: 50px; min-height: 44px; padding: 4px 9px; border: 1px solid var(--line); border-radius: 22px; background: none; cursor: pointer; }
 #emojis button[aria-pressed=true] { border-color: var(--plum); box-shadow: inset 0 0 0 1px var(--plum); }
@@ -148,6 +150,7 @@ footer a { color: var(--gold); }
   </div>
   <div class="side" id="side">
     <a class="pill" id="download">Download photo</a>
+    <p class="keys">Use the ← and → keys to browse, Esc to close.</p>
     <div id="social" hidden>
       <div id="emojis" role="group" aria-label="Reactions"></div>
       <ul id="comments"></ul>
@@ -273,7 +276,7 @@ function open(n) {
   d.href = REPO ? original(p.original) : `photos/web/${p.id}.${p.video ? "mp4" : "jpg"}`;
   d.download = p.original;
   d.textContent = p.video ? "Download video" : "Download photo";
-  if (!$("box").open) { $("box").showModal(); document.body.style.overflow = "hidden"; }
+  if (!$("box").open) { $("box").showModal(); $("next").focus({ focusVisible: false }); document.body.style.overflow = "hidden"; }
   history.replaceState(null, "", "#photo=" + encodeURIComponent(p.id));
   for (const k of [1, -1]) new Image().src = `photos/web/${photos[(current + k + photos.length) % photos.length].id}.jpg`;
   if (db) loadSocial(p.id);
@@ -301,10 +304,12 @@ $("box").addEventListener("close", () => {
   current = -1;
   tile?.focus();
 });
-$("box").addEventListener("keydown", e => {
-  if (/INPUT|TEXTAREA|VIDEO/.test(e.target.tagName)) return;
-  if (e.key === "ArrowLeft") open(current - 1);
-  if (e.key === "ArrowRight") open(current + 1);
+document.addEventListener("keydown", e => {
+  const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+  if (!step || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || /INPUT|TEXTAREA|VIDEO/.test(e.target.tagName)) return;
+  if ($("box").open) { e.preventDefault(); open(current + step); return; }
+  const tiles = [...document.querySelectorAll(".tile")], at = tiles.indexOf(document.activeElement);
+  if (at >= 0 && tiles[at + step]) { e.preventDefault(); tiles[at + step].focus(); }
 });
 let touch = null;
 $("stage").addEventListener("touchstart", e => { touch = e.touches.length === 1 && e.target.id !== "clip" ? e.touches[0] : null; }, { passive: true });
