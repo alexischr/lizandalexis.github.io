@@ -1,0 +1,2229 @@
+{
+ "albums": [
+  {
+   "name": "Boston",
+   "slug": "boston",
+   "tag": "boston-photos",
+   "zips": [
+    "all-boston-photos-1.zip",
+    "all-boston-photos-2.zip"
+   ],
+   "sections": [
+    {
+     "title": "Pre Ceremony",
+     "folder": "Pre Ceremony",
+     "photos": [
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-5",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-5.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-6",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-6.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-2",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-2.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-8-PM",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-8-PM.mp4",
+       "w": 1024,
+       "h": 576,
+       "video": true
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0736-Copy1",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0736-Copy1.jpg",
+       "w": 5992,
+       "h": 3995
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0773",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0773.jpg",
+       "w": 5890,
+       "h": 3927
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0741",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0741.jpg",
+       "w": 6031,
+       "h": 4021
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0752",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0752.jpg",
+       "w": 6029,
+       "h": 4019
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0756",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0756.jpg",
+       "w": 6021,
+       "h": 4014
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0758",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0758.jpg",
+       "w": 5801,
+       "h": 3867
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0763",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0763.jpg",
+       "w": 5733,
+       "h": 3822
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0768",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0768.jpg",
+       "w": 5821,
+       "h": 3881
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0769",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0769.jpg",
+       "w": 5472,
+       "h": 3648
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0771",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0771.jpg",
+       "w": 5799,
+       "h": 3866
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0774",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0774.jpg",
+       "w": 5641,
+       "h": 3761
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0776",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0776.jpg",
+       "w": 6018,
+       "h": 4012
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0783",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0783.jpg",
+       "w": 5404,
+       "h": 3603
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0796",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0796.jpg",
+       "w": 5276,
+       "h": 3517
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0797",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0797.jpg",
+       "w": 6040,
+       "h": 4027
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0801",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0801.jpg",
+       "w": 5911,
+       "h": 3941
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0807",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0807.jpg",
+       "w": 5893,
+       "h": 3929
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0813",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0813.jpg",
+       "w": 6034,
+       "h": 4023
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0817",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0817.jpg",
+       "w": 5914,
+       "h": 3943
+      },
+      {
+       "id": "boston-Details-Liz-Alexis_Details_0717",
+       "original": "boston-Details-Liz-Alexis_Details_0717.jpg",
+       "w": 5336,
+       "h": 3557
+      },
+      {
+       "id": "boston-Details-Liz-Alexis_Details_0716",
+       "original": "boston-Details-Liz-Alexis_Details_0716.jpg",
+       "w": 5844,
+       "h": 3896
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0823",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0823.jpg",
+       "w": 5532,
+       "h": 3688
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0830",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0830.jpg",
+       "w": 5297,
+       "h": 3531
+      }
+     ]
+    },
+    {
+     "title": "Ceremony",
+     "folder": "Ceremony",
+     "photos": []
+    },
+    {
+     "title": "Cocktail Hour",
+     "folder": "Cocktail Hour",
+     "photos": []
+    },
+    {
+     "title": "Formal portraits",
+     "folder": "Couples Portraits",
+     "photos": []
+    },
+    {
+     "title": "First dances",
+     "photos": []
+    },
+    {
+     "title": "Speeches",
+     "photos": []
+    },
+    {
+     "title": "Party time",
+     "folder": "Reception",
+     "photos": [
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-4",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-4.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0833",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0833.jpg",
+       "w": 5998,
+       "h": 3999
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0837",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0837.jpg",
+       "w": 5927,
+       "h": 3951
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0843",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0843.jpg",
+       "w": 3939,
+       "h": 5909
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0844",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0844.jpg",
+       "w": 5682,
+       "h": 3788
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0845",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0845.jpg",
+       "w": 5859,
+       "h": 3906
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0850",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0850.jpg",
+       "w": 4840,
+       "h": 3227
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0851",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0851.jpg",
+       "w": 5993,
+       "h": 3995
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0858-Copy1",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0858-Copy1.jpg",
+       "w": 5422,
+       "h": 3615
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0863",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0863.jpg",
+       "w": 5916,
+       "h": 3944
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0864",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0864.jpg",
+       "w": 5840,
+       "h": 3893
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0865",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0865.jpg",
+       "w": 5698,
+       "h": 3799
+      },
+      {
+       "id": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0866",
+       "original": "boston-Pre-Ceremony-Liz-Alexis_PreCeremony_0866.jpg",
+       "w": 5969,
+       "h": 3979
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0188",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0188.jpg",
+       "w": 5518,
+       "h": 3679
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0190",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0190.jpg",
+       "w": 5422,
+       "h": 3615
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0191",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0191.jpg",
+       "w": 5476,
+       "h": 3651
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0193",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0193.jpg",
+       "w": 5890,
+       "h": 3927
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0194-Copy1",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0194-Copy1.jpg",
+       "w": 5859,
+       "h": 3906
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0196",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0196.jpg",
+       "w": 5775,
+       "h": 3850
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0200",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0200.jpg",
+       "w": 5952,
+       "h": 3968
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0203",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0203.jpg",
+       "w": 5808,
+       "h": 3872
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0204",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0204.jpg",
+       "w": 6048,
+       "h": 4032
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0206",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0206.jpg",
+       "w": 5153,
+       "h": 3435
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0207",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0207.jpg",
+       "w": 6024,
+       "h": 4016
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0211",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0211.jpg",
+       "w": 5990,
+       "h": 3993
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0213",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0213.jpg",
+       "w": 5633,
+       "h": 3755
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0216",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0216.jpg",
+       "w": 5793,
+       "h": 3862
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0217-Copy1",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0217-Copy1.jpg",
+       "w": 5925,
+       "h": 3950
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0219",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0219.jpg",
+       "w": 4997,
+       "h": 3331
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0220",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0220.jpg",
+       "w": 5918,
+       "h": 3945
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0222",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0222.jpg",
+       "w": 5358,
+       "h": 3572
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0223",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0223.jpg",
+       "w": 5811,
+       "h": 3874
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0224",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0224.jpg",
+       "w": 5435,
+       "h": 3623
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0225",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0225.jpg",
+       "w": 4529,
+       "h": 3019
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0226",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0226.jpg",
+       "w": 4221,
+       "h": 2814
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0228",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0228.jpg",
+       "w": 5917,
+       "h": 3945
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0231",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0231.jpg",
+       "w": 5615,
+       "h": 3743
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0239",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0239.jpg",
+       "w": 5849,
+       "h": 3899
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0241-Copy1",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0241-Copy1.jpg",
+       "w": 5649,
+       "h": 3766
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0243",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0243.jpg",
+       "w": 3444,
+       "h": 2296
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0245",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0245.jpg",
+       "w": 3198,
+       "h": 2132
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0248",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0248.jpg",
+       "w": 5817,
+       "h": 3878
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0249",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0249.jpg",
+       "w": 5881,
+       "h": 3921
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0250",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0250.jpg",
+       "w": 5814,
+       "h": 3876
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0251",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0251.jpg",
+       "w": 5950,
+       "h": 3967
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0258",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0258.jpg",
+       "w": 5630,
+       "h": 3753
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0260",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0260.jpg",
+       "w": 5814,
+       "h": 3876
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0263",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0263.jpg",
+       "w": 5445,
+       "h": 3630
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0264",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0264.jpg",
+       "w": 5721,
+       "h": 3814
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0265",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0265.jpg",
+       "w": 5208,
+       "h": 3472
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0266",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0266.jpg",
+       "w": 4583,
+       "h": 3055
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0267",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0267.jpg",
+       "w": 5882,
+       "h": 3921
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0268",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0268.jpg",
+       "w": 5147,
+       "h": 3431
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0269",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0269.jpg",
+       "w": 5865,
+       "h": 3910
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0271-Copy1",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0271-Copy1.jpg",
+       "w": 6029,
+       "h": 4019
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0275",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0275.jpg",
+       "w": 4684,
+       "h": 3123
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0277",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0277.jpg",
+       "w": 5884,
+       "h": 3923
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0288",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0288.jpg",
+       "w": 5932,
+       "h": 3955
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0291",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0291.jpg",
+       "w": 5877,
+       "h": 3918
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0296",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0296.jpg",
+       "w": 5827,
+       "h": 3885
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0302",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0302.jpg",
+       "w": 5241,
+       "h": 3494
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0313",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0313.jpg",
+       "w": 5941,
+       "h": 3961
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0317",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0317.jpg",
+       "w": 5905,
+       "h": 3937
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0318",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0318.jpg",
+       "w": 5709,
+       "h": 3806
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0324",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0324.jpg",
+       "w": 3665,
+       "h": 2443
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0325",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0325.jpg",
+       "w": 6026,
+       "h": 4017
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0338",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0338.jpg",
+       "w": 5878,
+       "h": 3919
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0341",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0341.jpg",
+       "w": 6035,
+       "h": 4023
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0345",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0345.jpg",
+       "w": 5477,
+       "h": 3651
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0358",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0358.jpg",
+       "w": 4867,
+       "h": 3245
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0368",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0368.jpg",
+       "w": 5304,
+       "h": 3536
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0371",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0371.jpg",
+       "w": 5880,
+       "h": 3920
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0376",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0376.jpg",
+       "w": 5677,
+       "h": 3785
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0384",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0384.jpg",
+       "w": 4354,
+       "h": 2903
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0389",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0389.jpg",
+       "w": 5984,
+       "h": 3989
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0392",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0392.jpg",
+       "w": 5943,
+       "h": 3962
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0396",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0396.jpg",
+       "w": 5725,
+       "h": 3817
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0412",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0412.jpg",
+       "w": 5673,
+       "h": 3782
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0419",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0419.jpg",
+       "w": 5291,
+       "h": 3527
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0428",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0428.jpg",
+       "w": 5350,
+       "h": 3567
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0433",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0433.jpg",
+       "w": 5864,
+       "h": 3909
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0441",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0441.jpg",
+       "w": 5858,
+       "h": 3905
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0446-Copy1",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0446-Copy1.jpg",
+       "w": 5930,
+       "h": 3953
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0453",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0453.jpg",
+       "w": 5667,
+       "h": 3778
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0463",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0463.jpg",
+       "w": 5970,
+       "h": 3980
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0474",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0474.jpg",
+       "w": 5585,
+       "h": 3723
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0475",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0475.jpg",
+       "w": 5975,
+       "h": 3983
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0478",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0478.jpg",
+       "w": 4889,
+       "h": 3259
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0479",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0479.jpg",
+       "w": 5984,
+       "h": 3989
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0489",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0489.jpg",
+       "w": 5169,
+       "h": 3446
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0493-Copy1",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0493-Copy1.jpg",
+       "w": 5864,
+       "h": 3909
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0499",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0499.jpg",
+       "w": 4494,
+       "h": 2996
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0506",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0506.jpg",
+       "w": 5979,
+       "h": 3986
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0517",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0517.jpg",
+       "w": 5510,
+       "h": 3673
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0519",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0519.jpg",
+       "w": 5929,
+       "h": 3953
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0520",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0520.jpg",
+       "w": 5937,
+       "h": 3958
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0524",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0524.jpg",
+       "w": 5827,
+       "h": 3885
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0525",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0525.jpg",
+       "w": 5794,
+       "h": 3863
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0540",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0540.jpg",
+       "w": 2988,
+       "h": 3735
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0549",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0549.jpg",
+       "w": 5881,
+       "h": 3921
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0553",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0553.jpg",
+       "w": 5887,
+       "h": 3925
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0555",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0555.jpg",
+       "w": 5754,
+       "h": 3836
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0556",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0556.jpg",
+       "w": 4169,
+       "h": 2779
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0560",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0560.jpg",
+       "w": 6045,
+       "h": 4030
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0564",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0564.jpg",
+       "w": 5126,
+       "h": 3417
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0567",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0567.jpg",
+       "w": 5717,
+       "h": 3811
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0569",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0569.jpg",
+       "w": 5521,
+       "h": 3681
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0571",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0571.jpg",
+       "w": 5830,
+       "h": 3887
+      },
+      {
+       "id": "boston-Ceremony-Liz-Alexis_Ceremony_0572",
+       "original": "boston-Ceremony-Liz-Alexis_Ceremony_0572.jpg",
+       "w": 5820,
+       "h": 3880
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0578",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0578.jpg",
+       "w": 5158,
+       "h": 3439
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0590",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0590.jpg",
+       "w": 5682,
+       "h": 3788
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0592",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0592.jpg",
+       "w": 5447,
+       "h": 3631
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0599",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0599.jpg",
+       "w": 5987,
+       "h": 3991
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0609",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0609.jpg",
+       "w": 5659,
+       "h": 3773
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0620",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0620.jpg",
+       "w": 5900,
+       "h": 3933
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0625",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0625.jpg",
+       "w": 5917,
+       "h": 3945
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0627",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0627.jpg",
+       "w": 5869,
+       "h": 3913
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0629",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0629.jpg",
+       "w": 5754,
+       "h": 3836
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0635",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0635.jpg",
+       "w": 5912,
+       "h": 3941
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0636",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0636.jpg",
+       "w": 5403,
+       "h": 3602
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0638",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0638.jpg",
+       "w": 5881,
+       "h": 3921
+      },
+      {
+       "id": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0640",
+       "original": "boston-Cocktail-Hour-Liz-Alexis_CocktailHour_0640.jpg",
+       "w": 5009,
+       "h": 3339
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1354",
+       "original": "boston-Formals-Liz-Alexis_Formals_1354.jpg",
+       "w": 5308,
+       "h": 3539
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1326",
+       "original": "boston-Formals-Liz-Alexis_Formals_1326.jpg",
+       "w": 3275,
+       "h": 2183
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1340",
+       "original": "boston-Formals-Liz-Alexis_Formals_1340.jpg",
+       "w": 4961,
+       "h": 3307
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1329",
+       "original": "boston-Formals-Liz-Alexis_Formals_1329.jpg",
+       "w": 4808,
+       "h": 3205
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1332",
+       "original": "boston-Formals-Liz-Alexis_Formals_1332.jpg",
+       "w": 4750,
+       "h": 3167
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1337",
+       "original": "boston-Formals-Liz-Alexis_Formals_1337.jpg",
+       "w": 4473,
+       "h": 2982
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1334",
+       "original": "boston-Formals-Liz-Alexis_Formals_1334.jpg",
+       "w": 5323,
+       "h": 3549
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1344",
+       "original": "boston-Formals-Liz-Alexis_Formals_1344.jpg",
+       "w": 4513,
+       "h": 3009
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1345",
+       "original": "boston-Formals-Liz-Alexis_Formals_1345.jpg",
+       "w": 4375,
+       "h": 2917
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1349",
+       "original": "boston-Formals-Liz-Alexis_Formals_1349.jpg",
+       "w": 5185,
+       "h": 3457
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1351",
+       "original": "boston-Formals-Liz-Alexis_Formals_1351.jpg",
+       "w": 3965,
+       "h": 2643
+      },
+      {
+       "id": "boston-Formals-Liz-Alexis_Formals_1321",
+       "original": "boston-Formals-Liz-Alexis_Formals_1321.jpg",
+       "w": 3792,
+       "h": 5688
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0643",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0643.jpg",
+       "w": 5723,
+       "h": 3815
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0646",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0646.jpg",
+       "w": 5926,
+       "h": 3951
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0647",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0647.jpg",
+       "w": 6024,
+       "h": 4016
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0653",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0653.jpg",
+       "w": 3855,
+       "h": 5782
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0654",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0654.jpg",
+       "w": 5253,
+       "h": 3502
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0658",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0658.jpg",
+       "w": 4990,
+       "h": 3327
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0659",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0659.jpg",
+       "w": 3136,
+       "h": 3920
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0660",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0660.jpg",
+       "w": 3633,
+       "h": 4541
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0663",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0663.jpg",
+       "w": 2961,
+       "h": 3701
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0666",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0666.jpg",
+       "w": 5786,
+       "h": 3857
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0673",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0673.jpg",
+       "w": 6048,
+       "h": 4032
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0679",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0679.jpg",
+       "w": 3895,
+       "h": 5842
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0684-Copy1",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0684-Copy1.jpg",
+       "w": 4019,
+       "h": 6028
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0685",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0685.jpg",
+       "w": 4019,
+       "h": 6028
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0686",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0686.jpg",
+       "w": 3214,
+       "h": 4018
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0687",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0687.jpg",
+       "w": 5770,
+       "h": 3847
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0688",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0688.jpg",
+       "w": 5720,
+       "h": 3813
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0692",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0692.jpg",
+       "w": 3615,
+       "h": 2410
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0693",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0693.jpg",
+       "w": 2885,
+       "h": 3606
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0695",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0695.jpg",
+       "w": 5920,
+       "h": 3947
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0696",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0696.jpg",
+       "w": 5471,
+       "h": 3647
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0700",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0700.jpg",
+       "w": 5990,
+       "h": 3993
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0701",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0701.jpg",
+       "w": 4207,
+       "h": 2805
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0702",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0702.jpg",
+       "w": 3049,
+       "h": 2033
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0704",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0704.jpg",
+       "w": 6048,
+       "h": 4032
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0708",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0708.jpg",
+       "w": 4294,
+       "h": 2863
+      },
+      {
+       "id": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0711",
+       "original": "boston-Couples-Portraits-Liz-Alexis_CouplesPortraits_0711.jpg",
+       "w": 2401,
+       "h": 1601
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0868",
+       "original": "boston-Reception-Liz-Alexis_Reception_0868.jpg",
+       "w": 5088,
+       "h": 3392
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0876",
+       "original": "boston-Reception-Liz-Alexis_Reception_0876.jpg",
+       "w": 5995,
+       "h": 3997
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0878",
+       "original": "boston-Reception-Liz-Alexis_Reception_0878.jpg",
+       "w": 4890,
+       "h": 3260
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0884",
+       "original": "boston-Reception-Liz-Alexis_Reception_0884.jpg",
+       "w": 5041,
+       "h": 3361
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0890",
+       "original": "boston-Reception-Liz-Alexis_Reception_0890.jpg",
+       "w": 5066,
+       "h": 3377
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0903",
+       "original": "boston-Reception-Liz-Alexis_Reception_0903.jpg",
+       "w": 4458,
+       "h": 2972
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0905",
+       "original": "boston-Reception-Liz-Alexis_Reception_0905.jpg",
+       "w": 5659,
+       "h": 3773
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0907",
+       "original": "boston-Reception-Liz-Alexis_Reception_0907.jpg",
+       "w": 5912,
+       "h": 3941
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0909",
+       "original": "boston-Reception-Liz-Alexis_Reception_0909.jpg",
+       "w": 5600,
+       "h": 3733
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0911",
+       "original": "boston-Reception-Liz-Alexis_Reception_0911.jpg",
+       "w": 5416,
+       "h": 3611
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0913",
+       "original": "boston-Reception-Liz-Alexis_Reception_0913.jpg",
+       "w": 5055,
+       "h": 3370
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0914",
+       "original": "boston-Reception-Liz-Alexis_Reception_0914.jpg",
+       "w": 5981,
+       "h": 3987
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0915",
+       "original": "boston-Reception-Liz-Alexis_Reception_0915.jpg",
+       "w": 4779,
+       "h": 3186
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0918",
+       "original": "boston-Reception-Liz-Alexis_Reception_0918.jpg",
+       "w": 4952,
+       "h": 3301
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0922",
+       "original": "boston-Reception-Liz-Alexis_Reception_0922.jpg",
+       "w": 4977,
+       "h": 3318
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0924",
+       "original": "boston-Reception-Liz-Alexis_Reception_0924.jpg",
+       "w": 3996,
+       "h": 2664
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0927",
+       "original": "boston-Reception-Liz-Alexis_Reception_0927.jpg",
+       "w": 4518,
+       "h": 3012
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0933",
+       "original": "boston-Reception-Liz-Alexis_Reception_0933.jpg",
+       "w": 4816,
+       "h": 3211
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0934",
+       "original": "boston-Reception-Liz-Alexis_Reception_0934.jpg",
+       "w": 5975,
+       "h": 3983
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0941",
+       "original": "boston-Reception-Liz-Alexis_Reception_0941.jpg",
+       "w": 3525,
+       "h": 2350
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0943",
+       "original": "boston-Reception-Liz-Alexis_Reception_0943.jpg",
+       "w": 5356,
+       "h": 3571
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0946",
+       "original": "boston-Reception-Liz-Alexis_Reception_0946.jpg",
+       "w": 3177,
+       "h": 2118
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0947",
+       "original": "boston-Reception-Liz-Alexis_Reception_0947.jpg",
+       "w": 4451,
+       "h": 2967
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0950",
+       "original": "boston-Reception-Liz-Alexis_Reception_0950.jpg",
+       "w": 5071,
+       "h": 3381
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0954",
+       "original": "boston-Reception-Liz-Alexis_Reception_0954.jpg",
+       "w": 6031,
+       "h": 4021
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0959",
+       "original": "boston-Reception-Liz-Alexis_Reception_0959.jpg",
+       "w": 4494,
+       "h": 2996
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0960",
+       "original": "boston-Reception-Liz-Alexis_Reception_0960.jpg",
+       "w": 4900,
+       "h": 3267
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0962",
+       "original": "boston-Reception-Liz-Alexis_Reception_0962.jpg",
+       "w": 3036,
+       "h": 2024
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0963",
+       "original": "boston-Reception-Liz-Alexis_Reception_0963.jpg",
+       "w": 5031,
+       "h": 3354
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0967",
+       "original": "boston-Reception-Liz-Alexis_Reception_0967.jpg",
+       "w": 5925,
+       "h": 3950
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0978",
+       "original": "boston-Reception-Liz-Alexis_Reception_0978.jpg",
+       "w": 5924,
+       "h": 3949
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0980",
+       "original": "boston-Reception-Liz-Alexis_Reception_0980.jpg",
+       "w": 5564,
+       "h": 3709
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0988",
+       "original": "boston-Reception-Liz-Alexis_Reception_0988.jpg",
+       "w": 4393,
+       "h": 2929
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0991",
+       "original": "boston-Reception-Liz-Alexis_Reception_0991.jpg",
+       "w": 5461,
+       "h": 3641
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0995",
+       "original": "boston-Reception-Liz-Alexis_Reception_0995.jpg",
+       "w": 5730,
+       "h": 3820
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_0998-Copy1",
+       "original": "boston-Reception-Liz-Alexis_Reception_0998-Copy1.jpg",
+       "w": 5981,
+       "h": 3987
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1000",
+       "original": "boston-Reception-Liz-Alexis_Reception_1000.jpg",
+       "w": 5595,
+       "h": 3730
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1002",
+       "original": "boston-Reception-Liz-Alexis_Reception_1002.jpg",
+       "w": 5961,
+       "h": 3974
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1034",
+       "original": "boston-Reception-Liz-Alexis_Reception_1034.jpg",
+       "w": 5834,
+       "h": 3889
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1035",
+       "original": "boston-Reception-Liz-Alexis_Reception_1035.jpg",
+       "w": 5944,
+       "h": 3963
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1047-Copy1",
+       "original": "boston-Reception-Liz-Alexis_Reception_1047-Copy1.jpg",
+       "w": 5678,
+       "h": 3785
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1053",
+       "original": "boston-Reception-Liz-Alexis_Reception_1053.jpg",
+       "w": 5881,
+       "h": 3921
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1063",
+       "original": "boston-Reception-Liz-Alexis_Reception_1063.jpg",
+       "w": 5888,
+       "h": 3925
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1070",
+       "original": "boston-Reception-Liz-Alexis_Reception_1070.jpg",
+       "w": 5855,
+       "h": 3903
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1073",
+       "original": "boston-Reception-Liz-Alexis_Reception_1073.jpg",
+       "w": 5927,
+       "h": 3951
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1075",
+       "original": "boston-Reception-Liz-Alexis_Reception_1075.jpg",
+       "w": 5875,
+       "h": 3917
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1076",
+       "original": "boston-Reception-Liz-Alexis_Reception_1076.jpg",
+       "w": 5979,
+       "h": 3986
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1080",
+       "original": "boston-Reception-Liz-Alexis_Reception_1080.jpg",
+       "w": 5649,
+       "h": 3766
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1081",
+       "original": "boston-Reception-Liz-Alexis_Reception_1081.jpg",
+       "w": 5944,
+       "h": 3963
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1091",
+       "original": "boston-Reception-Liz-Alexis_Reception_1091.jpg",
+       "w": 5360,
+       "h": 3573
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-3-PM",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-3-PM.mp4",
+       "w": 1024,
+       "h": 576,
+       "video": true
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1094",
+       "original": "boston-Reception-Liz-Alexis_Reception_1094.jpg",
+       "w": 5937,
+       "h": 3958
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1097",
+       "original": "boston-Reception-Liz-Alexis_Reception_1097.jpg",
+       "w": 5795,
+       "h": 3863
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1102",
+       "original": "boston-Reception-Liz-Alexis_Reception_1102.jpg",
+       "w": 5850,
+       "h": 3900
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1103",
+       "original": "boston-Reception-Liz-Alexis_Reception_1103.jpg",
+       "w": 5577,
+       "h": 3718
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1106",
+       "original": "boston-Reception-Liz-Alexis_Reception_1106.jpg",
+       "w": 4567,
+       "h": 3045
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1114",
+       "original": "boston-Reception-Liz-Alexis_Reception_1114.jpg",
+       "w": 4534,
+       "h": 3023
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1118",
+       "original": "boston-Reception-Liz-Alexis_Reception_1118.jpg",
+       "w": 4546,
+       "h": 3031
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1120",
+       "original": "boston-Reception-Liz-Alexis_Reception_1120.jpg",
+       "w": 5762,
+       "h": 3841
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1121-Copy1",
+       "original": "boston-Reception-Liz-Alexis_Reception_1121-Copy1.jpg",
+       "w": 5902,
+       "h": 3935
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1124",
+       "original": "boston-Reception-Liz-Alexis_Reception_1124.jpg",
+       "w": 5931,
+       "h": 3954
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1128",
+       "original": "boston-Reception-Liz-Alexis_Reception_1128.jpg",
+       "w": 5935,
+       "h": 3957
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1134",
+       "original": "boston-Reception-Liz-Alexis_Reception_1134.jpg",
+       "w": 4690,
+       "h": 3127
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1135",
+       "original": "boston-Reception-Liz-Alexis_Reception_1135.jpg",
+       "w": 5280,
+       "h": 3520
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1136",
+       "original": "boston-Reception-Liz-Alexis_Reception_1136.jpg",
+       "w": 5926,
+       "h": 3951
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1137",
+       "original": "boston-Reception-Liz-Alexis_Reception_1137.jpg",
+       "w": 3693,
+       "h": 2462
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1144",
+       "original": "boston-Reception-Liz-Alexis_Reception_1144.jpg",
+       "w": 5976,
+       "h": 3984
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1152",
+       "original": "boston-Reception-Liz-Alexis_Reception_1152.jpg",
+       "w": 6012,
+       "h": 4008
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1158",
+       "original": "boston-Reception-Liz-Alexis_Reception_1158.jpg",
+       "w": 4333,
+       "h": 2889
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-37-PM",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-37-PM.mp4",
+       "w": 464,
+       "h": 832,
+       "video": true
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1159-Copy1",
+       "original": "boston-Reception-Liz-Alexis_Reception_1159-Copy1.jpg",
+       "w": 6048,
+       "h": 4032
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1163",
+       "original": "boston-Reception-Liz-Alexis_Reception_1163.jpg",
+       "w": 5765,
+       "h": 3843
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1168",
+       "original": "boston-Reception-Liz-Alexis_Reception_1168.jpg",
+       "w": 5696,
+       "h": 3797
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1170",
+       "original": "boston-Reception-Liz-Alexis_Reception_1170.jpg",
+       "w": 4221,
+       "h": 2814
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1172",
+       "original": "boston-Reception-Liz-Alexis_Reception_1172.jpg",
+       "w": 4180,
+       "h": 2787
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1173",
+       "original": "boston-Reception-Liz-Alexis_Reception_1173.jpg",
+       "w": 4020,
+       "h": 2680
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1174",
+       "original": "boston-Reception-Liz-Alexis_Reception_1174.jpg",
+       "w": 3446,
+       "h": 2297
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1175",
+       "original": "boston-Reception-Liz-Alexis_Reception_1175.jpg",
+       "w": 5606,
+       "h": 3737
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1176",
+       "original": "boston-Reception-Liz-Alexis_Reception_1176.jpg",
+       "w": 3871,
+       "h": 2581
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1015",
+       "original": "boston-Reception-Liz-Alexis_Reception_1015.jpg",
+       "w": 5400,
+       "h": 3600
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1018",
+       "original": "boston-Reception-Liz-Alexis_Reception_1018.jpg",
+       "w": 5745,
+       "h": 3830
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1020",
+       "original": "boston-Reception-Liz-Alexis_Reception_1020.jpg",
+       "w": 5893,
+       "h": 3929
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1023",
+       "original": "boston-Reception-Liz-Alexis_Reception_1023.jpg",
+       "w": 5532,
+       "h": 3688
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1024",
+       "original": "boston-Reception-Liz-Alexis_Reception_1024.jpg",
+       "w": 5239,
+       "h": 3493
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1025",
+       "original": "boston-Reception-Liz-Alexis_Reception_1025.jpg",
+       "w": 5898,
+       "h": 3932
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1030",
+       "original": "boston-Reception-Liz-Alexis_Reception_1030.jpg",
+       "w": 6007,
+       "h": 4005
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1031",
+       "original": "boston-Reception-Liz-Alexis_Reception_1031.jpg",
+       "w": 5866,
+       "h": 3911
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1032",
+       "original": "boston-Reception-Liz-Alexis_Reception_1032.jpg",
+       "w": 5727,
+       "h": 3818
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1179",
+       "original": "boston-Reception-Liz-Alexis_Reception_1179.jpg",
+       "w": 5773,
+       "h": 3849
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1181",
+       "original": "boston-Reception-Liz-Alexis_Reception_1181.jpg",
+       "w": 5783,
+       "h": 3855
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1184",
+       "original": "boston-Reception-Liz-Alexis_Reception_1184.jpg",
+       "w": 5410,
+       "h": 3607
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1188",
+       "original": "boston-Reception-Liz-Alexis_Reception_1188.jpg",
+       "w": 4867,
+       "h": 3245
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1191",
+       "original": "boston-Reception-Liz-Alexis_Reception_1191.jpg",
+       "w": 4744,
+       "h": 3163
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1193",
+       "original": "boston-Reception-Liz-Alexis_Reception_1193.jpg",
+       "w": 4449,
+       "h": 2966
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1195",
+       "original": "boston-Reception-Liz-Alexis_Reception_1195.jpg",
+       "w": 6037,
+       "h": 4025
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1196",
+       "original": "boston-Reception-Liz-Alexis_Reception_1196.jpg",
+       "w": 5947,
+       "h": 3965
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1198",
+       "original": "boston-Reception-Liz-Alexis_Reception_1198.jpg",
+       "w": 5923,
+       "h": 3949
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1205",
+       "original": "boston-Reception-Liz-Alexis_Reception_1205.jpg",
+       "w": 5812,
+       "h": 3875
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1207",
+       "original": "boston-Reception-Liz-Alexis_Reception_1207.jpg",
+       "w": 4720,
+       "h": 3147
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1208",
+       "original": "boston-Reception-Liz-Alexis_Reception_1208.jpg",
+       "w": 5862,
+       "h": 3908
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1211",
+       "original": "boston-Reception-Liz-Alexis_Reception_1211.jpg",
+       "w": 3947,
+       "h": 2631
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1212",
+       "original": "boston-Reception-Liz-Alexis_Reception_1212.jpg",
+       "w": 5998,
+       "h": 3999
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1213",
+       "original": "boston-Reception-Liz-Alexis_Reception_1213.jpg",
+       "w": 6042,
+       "h": 4028
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1215",
+       "original": "boston-Reception-Liz-Alexis_Reception_1215.jpg",
+       "w": 5056,
+       "h": 3371
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1220",
+       "original": "boston-Reception-Liz-Alexis_Reception_1220.jpg",
+       "w": 5799,
+       "h": 3866
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1222",
+       "original": "boston-Reception-Liz-Alexis_Reception_1222.jpg",
+       "w": 4099,
+       "h": 2733
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1223",
+       "original": "boston-Reception-Liz-Alexis_Reception_1223.jpg",
+       "w": 5623,
+       "h": 3749
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1224",
+       "original": "boston-Reception-Liz-Alexis_Reception_1224.jpg",
+       "w": 5765,
+       "h": 3843
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1225",
+       "original": "boston-Reception-Liz-Alexis_Reception_1225.jpg",
+       "w": 5932,
+       "h": 3955
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1230",
+       "original": "boston-Reception-Liz-Alexis_Reception_1230.jpg",
+       "w": 4829,
+       "h": 3219
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1232",
+       "original": "boston-Reception-Liz-Alexis_Reception_1232.jpg",
+       "w": 6037,
+       "h": 4025
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1233",
+       "original": "boston-Reception-Liz-Alexis_Reception_1233.jpg",
+       "w": 5185,
+       "h": 3457
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1236",
+       "original": "boston-Reception-Liz-Alexis_Reception_1236.jpg",
+       "w": 5067,
+       "h": 3378
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1237",
+       "original": "boston-Reception-Liz-Alexis_Reception_1237.jpg",
+       "w": 5630,
+       "h": 3753
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1238",
+       "original": "boston-Reception-Liz-Alexis_Reception_1238.jpg",
+       "w": 4308,
+       "h": 2872
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1239",
+       "original": "boston-Reception-Liz-Alexis_Reception_1239.jpg",
+       "w": 5935,
+       "h": 3957
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1241",
+       "original": "boston-Reception-Liz-Alexis_Reception_1241.jpg",
+       "w": 5393,
+       "h": 3595
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1242",
+       "original": "boston-Reception-Liz-Alexis_Reception_1242.jpg",
+       "w": 5846,
+       "h": 3897
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1243",
+       "original": "boston-Reception-Liz-Alexis_Reception_1243.jpg",
+       "w": 5952,
+       "h": 3968
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1244",
+       "original": "boston-Reception-Liz-Alexis_Reception_1244.jpg",
+       "w": 5926,
+       "h": 3951
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1245",
+       "original": "boston-Reception-Liz-Alexis_Reception_1245.jpg",
+       "w": 5765,
+       "h": 3843
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1246",
+       "original": "boston-Reception-Liz-Alexis_Reception_1246.jpg",
+       "w": 5794,
+       "h": 3863
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1247",
+       "original": "boston-Reception-Liz-Alexis_Reception_1247.jpg",
+       "w": 5755,
+       "h": 3837
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1253",
+       "original": "boston-Reception-Liz-Alexis_Reception_1253.jpg",
+       "w": 5469,
+       "h": 3646
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1255",
+       "original": "boston-Reception-Liz-Alexis_Reception_1255.jpg",
+       "w": 5961,
+       "h": 3974
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1256",
+       "original": "boston-Reception-Liz-Alexis_Reception_1256.jpg",
+       "w": 5837,
+       "h": 3891
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1257",
+       "original": "boston-Reception-Liz-Alexis_Reception_1257.jpg",
+       "w": 5710,
+       "h": 3807
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1258",
+       "original": "boston-Reception-Liz-Alexis_Reception_1258.jpg",
+       "w": 5499,
+       "h": 3666
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1259",
+       "original": "boston-Reception-Liz-Alexis_Reception_1259.jpg",
+       "w": 5537,
+       "h": 3691
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1260",
+       "original": "boston-Reception-Liz-Alexis_Reception_1260.jpg",
+       "w": 5824,
+       "h": 3883
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1261",
+       "original": "boston-Reception-Liz-Alexis_Reception_1261.jpg",
+       "w": 5976,
+       "h": 3984
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1262",
+       "original": "boston-Reception-Liz-Alexis_Reception_1262.jpg",
+       "w": 5515,
+       "h": 3677
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1263",
+       "original": "boston-Reception-Liz-Alexis_Reception_1263.jpg",
+       "w": 6017,
+       "h": 4011
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1265",
+       "original": "boston-Reception-Liz-Alexis_Reception_1265.jpg",
+       "w": 6029,
+       "h": 4019
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1266",
+       "original": "boston-Reception-Liz-Alexis_Reception_1266.jpg",
+       "w": 5985,
+       "h": 3990
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1268",
+       "original": "boston-Reception-Liz-Alexis_Reception_1268.jpg",
+       "w": 6015,
+       "h": 4010
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1270",
+       "original": "boston-Reception-Liz-Alexis_Reception_1270.jpg",
+       "w": 5864,
+       "h": 3909
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1271",
+       "original": "boston-Reception-Liz-Alexis_Reception_1271.jpg",
+       "w": 5987,
+       "h": 3991
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1272",
+       "original": "boston-Reception-Liz-Alexis_Reception_1272.jpg",
+       "w": 5547,
+       "h": 3698
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1273",
+       "original": "boston-Reception-Liz-Alexis_Reception_1273.jpg",
+       "w": 5487,
+       "h": 3658
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1276",
+       "original": "boston-Reception-Liz-Alexis_Reception_1276.jpg",
+       "w": 6006,
+       "h": 4004
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1281",
+       "original": "boston-Reception-Liz-Alexis_Reception_1281.jpg",
+       "w": 6012,
+       "h": 4008
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1282",
+       "original": "boston-Reception-Liz-Alexis_Reception_1282.jpg",
+       "w": 5958,
+       "h": 3972
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1283",
+       "original": "boston-Reception-Liz-Alexis_Reception_1283.jpg",
+       "w": 5727,
+       "h": 3818
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1285",
+       "original": "boston-Reception-Liz-Alexis_Reception_1285.jpg",
+       "w": 5929,
+       "h": 3953
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1286",
+       "original": "boston-Reception-Liz-Alexis_Reception_1286.jpg",
+       "w": 5987,
+       "h": 3991
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1287",
+       "original": "boston-Reception-Liz-Alexis_Reception_1287.jpg",
+       "w": 5378,
+       "h": 3585
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1289",
+       "original": "boston-Reception-Liz-Alexis_Reception_1289.jpg",
+       "w": 5908,
+       "h": 3939
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1290",
+       "original": "boston-Reception-Liz-Alexis_Reception_1290.jpg",
+       "w": 5903,
+       "h": 3935
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1293",
+       "original": "boston-Reception-Liz-Alexis_Reception_1293.jpg",
+       "w": 5998,
+       "h": 3999
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1294",
+       "original": "boston-Reception-Liz-Alexis_Reception_1294.jpg",
+       "w": 6029,
+       "h": 4019
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1295",
+       "original": "boston-Reception-Liz-Alexis_Reception_1295.jpg",
+       "w": 5762,
+       "h": 3841
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1297",
+       "original": "boston-Reception-Liz-Alexis_Reception_1297.jpg",
+       "w": 5750,
+       "h": 3833
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1299",
+       "original": "boston-Reception-Liz-Alexis_Reception_1299.jpg",
+       "w": 5686,
+       "h": 3791
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1301",
+       "original": "boston-Reception-Liz-Alexis_Reception_1301.jpg",
+       "w": 4765,
+       "h": 3177
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1302",
+       "original": "boston-Reception-Liz-Alexis_Reception_1302.jpg",
+       "w": 5906,
+       "h": 3937
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1303",
+       "original": "boston-Reception-Liz-Alexis_Reception_1303.jpg",
+       "w": 5914,
+       "h": 3943
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1304",
+       "original": "boston-Reception-Liz-Alexis_Reception_1304.jpg",
+       "w": 5611,
+       "h": 3741
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1307",
+       "original": "boston-Reception-Liz-Alexis_Reception_1307.jpg",
+       "w": 5859,
+       "h": 3906
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1308",
+       "original": "boston-Reception-Liz-Alexis_Reception_1308.jpg",
+       "w": 5850,
+       "h": 3900
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1309",
+       "original": "boston-Reception-Liz-Alexis_Reception_1309.jpg",
+       "w": 5622,
+       "h": 3748
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1310",
+       "original": "boston-Reception-Liz-Alexis_Reception_1310.jpg",
+       "w": 5221,
+       "h": 3481
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1311",
+       "original": "boston-Reception-Liz-Alexis_Reception_1311.jpg",
+       "w": 5030,
+       "h": 3353
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1312",
+       "original": "boston-Reception-Liz-Alexis_Reception_1312.jpg",
+       "w": 5962,
+       "h": 3975
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1313",
+       "original": "boston-Reception-Liz-Alexis_Reception_1313.jpg",
+       "w": 6003,
+       "h": 4002
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1314",
+       "original": "boston-Reception-Liz-Alexis_Reception_1314.jpg",
+       "w": 5361,
+       "h": 3574
+      },
+      {
+       "id": "boston-Reception-Liz-Alexis_Reception_1315",
+       "original": "boston-Reception-Liz-Alexis_Reception_1315.jpg",
+       "w": 5956,
+       "h": 3971
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-38-PM",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-38-PM.mp4",
+       "w": 464,
+       "h": 832,
+       "video": true
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-39-PM",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Video-2026-12-23-at-10-26-39-PM.mp4",
+       "w": 464,
+       "h": 832,
+       "video": true
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-1",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-1.jpeg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM",
+       "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM.jpeg",
+       "w": 1200,
+       "h": 1600
+      }
+     ]
+    }
+   ],
+   "removed": [
+    {
+     "id": "boston-Preview-Liz-Alexis_Preview_0007",
+     "original": "boston-Preview-Liz-Alexis_Preview_0007.jpg",
+     "w": 5890,
+     "h": 3927
+    },
+    {
+     "id": "boston-Preview-Liz-Alexis_Preview_0016",
+     "original": "boston-Preview-Liz-Alexis_Preview_0016.jpg",
+     "w": 5859,
+     "h": 3906
+    },
+    {
+     "id": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-3",
+     "original": "boston-pre-and-post-wedding-WhatsApp-Image-2026-12-23-at-10-23-10-PM-3.jpeg",
+     "w": 1200,
+     "h": 1600
+    }
+   ]
+  }
+ ]
+}

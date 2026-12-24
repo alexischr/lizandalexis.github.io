@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, noimageindex">
+<meta name="theme-color" content="#F3EBF8">
+<title>Wedding photos | Liz &amp; Alexis</title>
+<meta property="og:title" content="Liz &amp; Alexis: wedding photos">
+<meta property="og:description" content="Photos from our celebrations in Boston and Cyprus.">
+<meta property="og:image" content="https://lizandalexis.us/savethedate.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="stylesheet" href="css/normalize.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/styles.min.css">
+<link rel="stylesheet" href="css/queries.css">
+<style>
+/* Your site's own stylesheets do most of the work. These rules are only for this page. */
+:root {
+  --bg: #F3EBF8;      /* lilac page */
+  --ink: #1c3653;
+  --head: #3d4351;
+  --line: #d9cde2;
+  --plum: #372428;
+  --gold: #86670f;    /* your gold, a little deeper so white text is readable */
+  --row-height: 230px;
+}
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-weight: 400; font-size: 15px; line-height: 1.7; }
+*:focus-visible { outline: 3px solid var(--plum) !important; outline-offset: 2px; }
+.pill { display: inline-block; padding: 10px 24px; min-height: 44px; border: 2px solid var(--gold); border-radius: 40px;
+  background: var(--gold); color: #fff; font-size: 13px; line-height: 20px; text-transform: uppercase; cursor: pointer; }
+.pill:hover, .pill:focus { background: var(--plum); border-color: var(--plum); color: #fff; }
+
+/* Site menu: scrolls away here so the album bar can stay in view */
+section.navigation { position: absolute; }
+section.navigation header { border-bottom-color: var(--line); }
+section.navigation header a { color: #3d3d3d; }
+section.navigation header ul.primary-nav li a, section.navigation header ul.member-actions li a { color: #3d3d3d; }
+section.navigation header ul li a:hover { color: var(--gold); }
+section.navigation header li a[aria-current] { color: var(--gold); font-weight: 700; }
+.nav-toggle { width: 44px; height: 44px; padding: 0; border: 0; background: none; top: -20px; right: 0; }
+.nav-toggle span { top: 21px; left: 4px; }
+.nav-toggle span, .nav-toggle span:before, .nav-toggle span:after { background: #3d3d3d; }
+.nav-toggle.active span:before, .nav-toggle.active span:after { background: #fff; }
+@media (min-width: 992px) { header .member-actions { top: 50px; } }
+@media (max-width: 991px) {
+  section.navigation header ul.primary-nav li a, section.navigation header ul.member-actions li a { color: #fff; font-size: 22px; }
+  section.navigation header li a[aria-current] { color: #e3c987; }
+  .header-nav.open { opacity: 1; overflow-y: auto; }
+}
+
+.intro-block { padding: 165px 20px 28px; max-width: 760px; margin: auto; text-align: center; }
+h1 { font-size: clamp(34px, 6vw, 56px); font-weight: 300; line-height: 1.15; color: var(--head); margin: 0 0 14px; }
+#intro-text { margin: 0; padding: 0; color: var(--ink); }
+#albums { display: flex; justify-content: center; gap: 10px; margin-top: 26px; }
+#albums a { padding: 10px 28px; min-height: 44px; border: 2px solid var(--plum); border-radius: 40px; color: var(--plum); font-size: 14px; line-height: 20px; text-transform: uppercase; }
+#albums a[aria-current], #albums a:hover { background: var(--plum); color: #fff; }
+.album-head { text-align: center; padding: 8px 20px 24px; }
+.album-head p { padding: 0 0 16px; margin: 0; color: var(--ink); }
+.zips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+#nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-block: 1px solid var(--line);
+  display: flex; gap: 4px; overflow-x: auto; padding: 0 12px; }
+#nav a { padding: 13px 12px; white-space: nowrap; color: var(--head); font-size: 13px; text-transform: uppercase; }
+#nav a:hover { color: var(--gold); }
+#nav a:first-child { margin-left: auto; } #nav a:last-child { margin-right: auto; }
+.part { padding: 34px 14px 8px; scroll-margin-top: 48px; }
+.part h2 { font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; text-align: center; color: var(--head); margin: 0 0 18px; }
+.grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.grid::after { content: ""; flex: 1000 0 0; }
+.tile { padding: 0; border: 0; background: var(--line); border-radius: 4px; cursor: pointer; overflow: hidden; }
+.tile { position: relative; }
+.tile.video::after { content: ""; position: absolute; inset: 0; margin: auto; width: 54px; height: 54px; border-radius: 50%;
+  background: rgba(55,36,40,.85) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M21 16l18 11-18 11z' fill='white'/%3E%3C/svg%3E"); }
+.tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#status { text-align: center; padding: 20px; color: var(--ink); }
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--bg); color: var(--ink); }
+dialog[open] { display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
+.stage { position: relative; background: #1d1316; display: flex; align-items: center; justify-content: center; min-height: 0; height: 100dvh; }
+.stage img, .stage video { max-width: 100%; max-height: 100%; object-fit: contain; }
+.stage button { position: absolute; width: 48px; height: 48px; border: 0; border-radius: 50%; background: rgba(55,36,40,.88); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+.stage button:focus-visible { outline-color: #fff; }
+#prev { left: 12px; } #next { right: 12px; } #close { top: 12px; left: 12px; }
+.side { padding: 20px; overflow-y: auto; height: 100dvh; }
+#emojis { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0; }
+#emojis button { min-width: 50px; min-height: 44px; padding: 4px 9px; border: 1px solid var(--line); border-radius: 22px; background: none; cursor: pointer; }
+#emojis button[aria-pressed=true] { border-color: var(--plum); box-shadow: inset 0 0 0 1px var(--plum); }
+#comments { list-style: none; padding: 0; margin: 0 0 20px; }
+#comments li { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; white-space: pre-wrap; }
+#comments b { display: block; }
+form label { display: block; font-weight: 400; margin-bottom: 10px; }
+form input, form textarea { width: 100%; padding: 10px; border: 1px solid #8d8096; border-radius: 6px; background: #fff; }
+.trap { position: absolute; left: -9999px; }
+#note { color: var(--ink); min-height: 1.5em; }
+@media (max-width: 760px) {
+  :root { --row-height: 130px; }
+  .grid { gap: 4px; } .part { padding-inline: 5px; } .intro-block { padding-top: 130px; }
+  dialog[open] { display: block; overflow-y: auto; }
+  .stage { height: 65dvh; } .side { height: auto; }
+}
+footer { padding: 70px 20px 30px; text-align: center; }
+footer p { margin: 0; padding: 0; }
+footer a { color: var(--gold); }
+</style>
+</head>
+<body>
+<section class="navigation">
+  <header>
+    <div class="header-content">
+      <div class="header-nav" id="site-menu">
+        <nav aria-label="Site">
+          <ul class="primary-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="boston.html">Boston</a></li>
+            <li><a href="cyprus.html">Cyprus</a></li>
+          </ul>
+          <ul class="member-actions">
+            <li><a href="https://www.icloud.com/sharedalbum/#B1g5qXGF1p8Wh2" class="login">Cute photos</a></li>
+            <li><a href="gallery.html" class="login" aria-current="page">Wedding photos</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="navicon"><button class="nav-toggle" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button></div>
+    </div>
+  </header>
+</section>
+
+<div class="intro-block">
+  <h1>Our wedding photos</h1>
+  <p id="intro-text">Tap a photo to see it larger or download it.</p>
+  <nav id="albums" aria-label="Weddings" hidden></nav>
+</div>
+<div class="album-head"><p id="when" hidden></p><div class="zips" id="zips"></div></div>
+<nav id="nav" aria-label="Photo sections" hidden></nav>
+<main id="main"></main>
+<p id="status" role="status">Loading photos…</p>
+<footer><p><small><a href="https://github.com/rampatra/wedding-website">Original website source code used with license.</a> Thank you Ram and Antara!!</small></p></footer>
+
+<dialog id="box" aria-label="Photo viewer">
+  <div class="stage" id="stage">
+    <img id="big" alt="">
+    <video id="clip" controls playsinline preload="metadata" hidden></video>
+    <button id="close" aria-label="Close">×</button>
+    <button id="prev" aria-label="Previous photo">‹</button>
+    <button id="next" aria-label="Next photo">›</button>
+  </div>
+  <div class="side" id="side">
+    <a class="pill" id="download">Download photo</a>
+    <div id="social" hidden>
+      <div id="emojis" role="group" aria-label="Reactions"></div>
+      <ul id="comments"></ul>
+      <form id="form">
+        <label>Your name <input id="name" maxlength="60" required autocomplete="name"></label>
+        <label>Comment <textarea id="text" maxlength="500" rows="3" required></textarea></label>
+        <label class="trap" aria-hidden="true">Website <input id="website" tabindex="-1" autocomplete="off"></label>
+        <button class="pill" id="send">Post comment</button>
+      </form>
+      <p id="note" role="status"></p>
+    </div>
+  </div>
+</dialog>
+
+<script type="module">
+/* ============ SETTINGS: the only part you need to edit ============ */
+
+// Your GitHub username and repository, where the full-size originals are uploaded as releases.
+// Example: "yourname/yourrepo"
+// While this is "", the download button gives the web-size copy.
+const REPO = "";
+
+// The line shown under each wedding's name.
+const DETAILS = {
+  boston: "May 24, 2026 in Arlington, MA",
+  cyprus: "September 27, 2026 in Paralimni, Cyprus"
+};
+
+// Paste your Firebase config here. While this is null, reactions and comments are hidden.
+// Example: { apiKey: "...", authDomain: "...", projectId: "...", appId: "..." }
+const FIREBASE = null;
+
+/* ================================================================== */
+
+const EMOJI = { heart: ["❤️", "Love"], laugh: ["😂", "Funny"], wow: ["😍", "Wow"], tears: ["🥹", "Happy tears"], party: ["🎉", "Celebrate"] };
+const SDK = "https://www.gstatic.com/firebasejs/10.12.2/";
+const $ = id => document.getElementById(id);
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} }
+};
+const original = file => `https://github.com/${REPO}/releases/download/${album.tag}/${encodeURIComponent(file)}`;
+const el = (tag, props = {}) => Object.assign(document.createElement(tag), props);
+
+let albums = [], album = null, photos = [], current = -1, db = null, fs = null;
+
+async function start() {
+  let data;
+  try {
+    const r = await fetch("photos.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+  } catch (e) {
+    console.error(e);
+    $("status").textContent = "The photos couldn’t load. Please refresh the page to try again.";
+    return;
+  }
+  albums = data.albums.filter(a => a.sections.some(s => s.photos.length));
+  $("status").textContent = albums.length ? "" : "No photos here yet.";
+  if (!albums.length) return;
+  $("albums").append(...albums.map(a => el("a", { href: "#" + a.slug, textContent: a.name })));
+  $("albums").hidden = albums.length < 2;
+  if (!fromHash()) showAlbum(albums[0]);
+  if (FIREBASE) {
+    try {
+      const [app, lite] = await Promise.all([import(SDK + "firebase-app.js"), import(SDK + "firebase-firestore-lite.js")]);
+      fs = lite; db = lite.getFirestore(app.initializeApp(FIREBASE));
+      $("social").hidden = false;
+      $("intro-text").textContent = "Tap a photo to see it larger, react, leave a comment or download it.";
+      if (current >= 0) loadSocial(photos[current].id);
+    } catch (e) { console.error("Comments unavailable", e); }
+  }
+}
+
+function showAlbum(a) {
+  if (album === a) return;
+  album = a; photos = [];
+  $("main").replaceChildren(); $("nav").replaceChildren(); $("zips").replaceChildren();
+  [...$("albums").children].forEach((link, i) => albums[i] === a ? link.setAttribute("aria-current", "true") : link.removeAttribute("aria-current"));
+  $("when").textContent = DETAILS[a.slug] || ""; $("when").hidden = !DETAILS[a.slug];
+  for (const s of a.sections.filter(s => s.photos.length)) {
+    const sec = el("section", { className: "part" });
+    if (s.title) sec.append(el("h2", { textContent: s.title }));
+    const grid = el("div", { className: "grid" });
+    s.photos.forEach((p, i) => {
+      const n = photos.push(p) - 1, ratio = p.w / p.h;
+      const b = el("button", { className: "tile", onclick: () => open(n) });
+      b.style.cssText = `flex:${ratio} 1 calc(var(--row-height) * ${ratio});aspect-ratio:${ratio}`;
+      b.append(el("img", { loading: "lazy", src: `photos/thumb/${p.id}.jpg`, alt: p.alt || `${a.name} ${s.title} ${p.video ? "video" : "photo"} ${i + 1}` }));
+      if (p.video) b.classList.add("video");
+      grid.append(b);
+    });
+    sec.append(grid);
+    $("main").append(sec);
+    if (s.title) $("nav").append(el("a", { href: "#" + a.slug, textContent: s.title, onclick: e => { e.preventDefault(); sec.scrollIntoView(); } }));
+  }
+  $("nav").hidden = $("nav").children.length < 2;
+  if (REPO) a.zips.forEach((z, i, all) => $("zips").append(el("a", { className: "pill", href: original(z),
+    textContent: `Download all ${a.name} photos` + (all.length > 1 ? ` (part ${i + 1} of ${all.length})` : "") })));
+}
+
+/* ---------- viewer ---------- */
+function stopClip() { const v = $("clip"); v.pause(); if (v.hasAttribute("src")) { v.removeAttribute("src"); v.load(); } }
+function open(n) {
+  current = (n + photos.length) % photos.length;
+  const p = photos[current];
+  stopClip();
+  $("big").hidden = !!p.video; $("clip").hidden = !p.video;
+  if (p.video) {
+    $("clip").poster = `photos/web/${p.id}.jpg`;
+    $("clip").src = `photos/web/${p.id}.mp4`;
+    $("clip").setAttribute("aria-label", p.alt || `Video ${current + 1} of ${photos.length}`);
+  } else $("big").src = `photos/web/${p.id}.jpg`;
+  $("big").alt = p.alt || `Photo ${current + 1} of ${photos.length}`;
+  const d = $("download");
+  d.href = REPO ? original(p.original) : `photos/web/${p.id}.${p.video ? "mp4" : "jpg"}`;
+  d.download = p.original;
+  d.textContent = p.video ? "Download video" : "Download photo";
+  if (!$("box").open) { $("box").showModal(); document.body.style.overflow = "hidden"; }
+  history.replaceState(null, "", "#photo=" + encodeURIComponent(p.id));
+  for (const k of [1, -1]) new Image().src = `photos/web/${photos[(current + k + photos.length) % photos.length].id}.jpg`;
+  if (db) loadSocial(p.id);
+}
+function fromHash() {
+  let h; try { h = decodeURIComponent(location.hash.slice(1)); } catch { return false; }
+  const id = h.startsWith("photo=") ? h.slice(6) : null;
+  const a = albums.find(a => id ? a.sections.some(s => s.photos.some(p => p.id === id)) : a.slug === h.toLowerCase());
+  if (!a) return false;
+  if (!id && $("box").open) $("box").close();
+  showAlbum(a);
+  const n = id ? photos.findIndex(p => p.id === id) : -1;
+  if (n >= 0 && n !== current) open(n);
+  return true;
+}
+addEventListener("hashchange", fromHash);
+$("close").onclick = () => $("box").close();
+$("prev").onclick = () => open(current - 1);
+$("next").onclick = () => open(current + 1);
+$("box").addEventListener("close", () => {
+  stopClip();
+  document.body.style.overflow = "";
+  history.replaceState(null, "", "#" + album.slug);
+  const tile = document.querySelectorAll(".tile")[current];
+  current = -1;
+  tile?.focus();
+});
+$("box").addEventListener("keydown", e => {
+  if (/INPUT|TEXTAREA|VIDEO/.test(e.target.tagName)) return;
+  if (e.key === "ArrowLeft") open(current - 1);
+  if (e.key === "ArrowRight") open(current + 1);
+});
+let touch = null;
+$("stage").addEventListener("touchstart", e => { touch = e.touches.length === 1 && e.target.id !== "clip" ? e.touches[0] : null; }, { passive: true });
+$("stage").addEventListener("touchend", e => {
+  if (!touch) return;
+  const x = e.changedTouches[0].clientX - touch.clientX, y = e.changedTouches[0].clientY - touch.clientY;
+  touch = null;
+  if (Math.abs(x) > 50 && Math.abs(x) > 2 * Math.abs(y)) open(current + (x < 0 ? 1 : -1));
+});
+
+/* ---------- reactions and comments ---------- */
+const showing = id => photos[current]?.id === id;
+const mine = (id, k) => `react:${id}:${k}`;
+
+async function loadSocial(id) {
+  $("note").textContent = ""; $("comments").replaceChildren(); drawEmojis(id, {});
+  try {
+    const [counts, found] = await Promise.all([
+      fs.getDoc(fs.doc(db, "photos", id)),
+      fs.getDocs(fs.query(fs.collection(db, "comments"), fs.where("photo", "==", id)))
+    ]);
+    if (!showing(id)) return;
+    drawEmojis(id, counts.data() || {});
+    found.docs.map(d => d.data()).sort((a, b) => a.created.toMillis() - b.created.toMillis()).forEach(addComment);
+  } catch (e) {
+    console.error(e);
+    if (showing(id)) $("note").textContent = "Comments couldn’t load right now.";
+  }
+}
+function drawEmojis(id, counts) {
+  $("emojis").replaceChildren(...Object.entries(EMOJI).map(([k, [icon, label]]) => {
+    const b = el("button", { type: "button" });
+    const paint = () => {
+      const n = Math.max(0, counts[k] || 0), on = !!store.get(mine(id, k));
+      b.textContent = n ? `${icon} ${n}` : icon;
+      b.setAttribute("aria-label", `${label}, ${n}`);
+      b.setAttribute("aria-pressed", on);
+    };
+    b.onclick = async () => {
+      const step = store.get(mine(id, k)) ? -1 : 1;
+      const apply = s => { counts[k] = (counts[k] || 0) + s; store.set(mine(id, k), s > 0 ? "1" : null); paint(); };
+      b.disabled = true; apply(step);
+      try { await fs.setDoc(fs.doc(db, "photos", id), { [k]: fs.increment(step) }, { merge: true }); }
+      catch (e) { console.error(e); apply(-step); if (showing(id)) $("note").textContent = "That reaction didn’t save. Please try again."; }
+      b.disabled = false;
+    };
+    paint();
+    return b;
+  }));
+}
+function addComment(c) {
+  const li = el("li");
+  li.append(el("b", { textContent: c.name }), c.text);
+  $("comments").append(li);
+}
+$("name").value = store.get("name") || "";
+$("form").onsubmit = async e => {
+  e.preventDefault();
+  const id = photos[current].id, name = $("name").value.trim(), text = $("text").value.trim();
+  if (!name || !text || $("website").value) return;
+  if (Date.now() - (+store.get("lastComment") || 0) < 10000) { $("note").textContent = "Please wait a few seconds before posting again."; return; }
+  $("send").disabled = true;
+  try {
+    await fs.addDoc(fs.collection(db, "comments"), { photo: id, name, text, created: fs.serverTimestamp() });
+    store.set("name", name); store.set("lastComment", String(Date.now()));
+    if (showing(id)) { addComment({ name, text }); $("text").value = ""; $("note").textContent = "Comment posted."; }
+  } catch (err) {
+    console.error(err);
+    $("note").textContent = "Your comment didn’t post. Please try again.";
+  }
+  $("send").disabled = false;
+};
+
+/* ---------- site menu on phones ---------- */
+function menu(on) {
+  $("menu").classList.toggle("active", on); $("site-menu").classList.toggle("open", on);
+  $("menu").setAttribute("aria-expanded", on); document.body.style.overflow = on ? "hidden" : "";
+}
+$("menu").onclick = () => menu(!$("site-menu").classList.contains("open"));
+addEventListener("keydown", e => { if (e.key === "Escape" && $("site-menu").classList.contains("open")) menu(false); });
+
+start();
+</script>
+</body>
+</html>
