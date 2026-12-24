@@ -149,6 +149,49 @@
         section.navigation.fixed .nav-toggle span:after {
             background: #ffffff;
         }
+        /* Link to the photo gallery at the top of the homepage */
+        #intro .photos-top {
+            padding: 90px 15px 34px;
+            text-align: center;
+        }
+        #intro .photos-top a {
+            display: inline-block;
+            padding: 15px 32px;
+            border-radius: 40px;
+            background: #372428;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.3;
+            text-transform: uppercase;
+        }
+        #intro .photos-top a:hover,
+        #intro .photos-top a:focus {
+            background: #86670f;
+        }
+
+        /* Readable label on the dark green RSVP button */
+        section.navigation header ul.member-actions li a.btn-white:not(:hover):not(:focus) {
+            color: #ffffff !important;
+        }
+        /* Phone menu: white links on the black background, at any scroll position */
+        @media (max-width: 991px) {
+            section.navigation header .header-nav ul.primary-nav li a,
+            section.navigation header .header-nav ul.member-actions li a {
+                color: #ffffff !important;
+            }
+            section.navigation header .header-nav ul.member-actions li a.btn-white:hover,
+            section.navigation header .header-nav ul.member-actions li a.btn-white:focus {
+                color: #1c3653 !important;
+            }
+            section.navigation .nav-toggle.active span {
+                background: transparent !important;
+            }
+            section.navigation .nav-toggle.active span:before,
+            section.navigation .nav-toggle.active span:after {
+                background: #ffffff !important;
+            }
+        }
     </style>
 </head>
 <body id="top">
@@ -167,6 +210,7 @@
                             <li><a href="index.html">Save the dates!
 
                             </a></li>
+                            <li><a href="gallery.html">Wedding photos</a></li>
                             <li><a href="boston.html">Boston</a></li>
                             <li><a href="cyprus.html">Cyprus</a></li>
                         </ul>
@@ -191,6 +235,7 @@
         <div class="row">
 
         </div>
+        <div class="photos-top"><a href="gallery.html">See our wedding photos</a></div>
         <img src="savethedate.jpg" alt="Photo booth strip showing a smiling couple in four frames with bold text overlays reading SAVE THE DATES followed by event details: 2026 BOSTON - MAY 24 CYPRUS - SEPT 27 lizandalexis.us. The vintage-style black and white photos capture joyful, intimate moments between the couple." class="wp1 savethedate">
     </div>
     <section id="invitation" class="section-padding">

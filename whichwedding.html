@@ -146,6 +146,28 @@
         section.navigation.fixed .nav-toggle span:after {
             background: #ffffff;
         }
+        /* Readable label on the dark green RSVP button */
+        section.navigation header ul.member-actions li a.btn-white:not(:hover):not(:focus) {
+            color: #ffffff !important;
+        }
+        /* Phone menu: white links on the black background, at any scroll position */
+        @media (max-width: 991px) {
+            section.navigation header .header-nav ul.primary-nav li a,
+            section.navigation header .header-nav ul.member-actions li a {
+                color: #ffffff !important;
+            }
+            section.navigation header .header-nav ul.member-actions li a.btn-white:hover,
+            section.navigation header .header-nav ul.member-actions li a.btn-white:focus {
+                color: #1c3653 !important;
+            }
+            section.navigation .nav-toggle.active span {
+                background: transparent !important;
+            }
+            section.navigation .nav-toggle.active span:before,
+            section.navigation .nav-toggle.active span:after {
+                background: #ffffff !important;
+            }
+        }
     </style>
 </head>
 <body id="top">
@@ -164,6 +186,7 @@
                             <li><a href="index.html">Save the dates!
 
                             </a></li>
+                            <li><a href="gallery.html">Wedding photos</a></li>
                             <li><a href="boston.html">Boston</a></li>
                             <li><a href="cyprus.html">Cyprus</a></li>
                         <ul class="member-actions">
