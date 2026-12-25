@@ -87,6 +87,8 @@ dialog[open] { display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
 #close { top: max(12px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); }
 .stage #more { display: none; }
 .side { padding: 20px; overflow-y: auto; height: 100dvh; }
+#caption { margin: 0 0 18px; padding: 0; font-size: 18px; line-height: 1.5; color: var(--head); white-space: pre-wrap; overflow-wrap: anywhere; }
+#overlay { display: none; }
 .keys { display: none; margin: 14px 0 0; padding: 0; color: var(--ink); font-size: 13px; line-height: 1.5; }
 @media (hover: hover) and (pointer: fine) and (min-width: 761px) { .keys { display: block; } }
 #emojis { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0; }
@@ -111,6 +113,8 @@ form input, form textarea { width: 100%; padding: 10px; border: 1px solid #8d809
   dialog[open] { display: block; overflow-y: auto; }
   .stage { height: 100dvh; }
   .side { height: auto; padding-inline: max(20px, env(safe-area-inset-left)) max(20px, env(safe-area-inset-right)); }
+  .stage:not(.isvideo) #overlay:not(:empty) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); max-width: 70%; margin: 0;
+    border: solid #372428; border-width: 6px 14px; padding: 0; border-radius: 6px; background: #372428; color: #fff; font-size: 14px; line-height: 1.4; text-align: center; }
   .stage #more { display: block; top: 12px; right: max(12px, env(safe-area-inset-right)); width: auto; height: 44px; padding: 0 14px; border-radius: 22px; font-size: 13px; }
 }
 footer { padding: 70px 20px 30px; text-align: center; }
@@ -155,12 +159,14 @@ footer a { color: var(--gold); }
   <div class="stage" id="stage">
     <img id="big" alt="">
     <video id="clip" controls playsinline preload="metadata" hidden></video>
+    <p id="overlay" aria-hidden="true"></p>
     <button id="close" aria-label="Close">×</button>
     <button id="prev" aria-label="Previous photo">‹</button>
     <button id="next" aria-label="Next photo">›</button>
     <button id="more">Comments ↓</button>
   </div>
   <div class="side" id="side">
+    <p id="caption" hidden></p>
     <a class="pill" id="download">Download photo</a>
     <p class="keys">Use the ← and → keys to browse, Esc to close.</p>
     <div id="social" hidden>
@@ -258,7 +264,7 @@ function showAlbum(a) {
       const n = photos.push(p) - 1, ratio = p.w / p.h;
       const b = el("button", { className: "tile", onclick: () => open(n) });
       b.style.cssText = `flex:${ratio} 1 calc(var(--row-height) * ${ratio});aspect-ratio:${ratio}`;
-      b.append(el("img", { loading: "lazy", src: `photos/thumb/${p.id}.jpg`, alt: p.alt || `${a.name} ${s.title} ${p.video ? "video" : "photo"} ${i + 1}` }));
+      b.append(el("img", { loading: "lazy", src: `photos/thumb/${p.id}.jpg`, alt: p.caption || `${a.name} ${s.title} ${p.video ? "video" : "photo"} ${i + 1}` }));
       if (p.video) b.classList.add("video");
       grid.append(b);
     });
@@ -279,13 +285,16 @@ function open(n) {
   stopClip();
   $("stage").style.setProperty("--ratio", p.w / p.h);
   $("box").scrollTop = 0;
+  $("caption").textContent = $("overlay").textContent = p.caption || "";
+  $("caption").hidden = !p.caption;
+  $("stage").classList.toggle("isvideo", !!p.video);
   $("big").hidden = !!p.video; $("clip").hidden = !p.video;
   if (p.video) {
     $("clip").poster = `photos/web/${p.id}.jpg`;
     $("clip").src = `photos/web/${p.id}.mp4`;
-    $("clip").setAttribute("aria-label", p.alt || `Video ${current + 1} of ${photos.length}`);
+    $("clip").setAttribute("aria-label", p.caption || `Video ${current + 1} of ${photos.length}`);
   } else $("big").src = `photos/web/${p.id}.jpg`;
-  $("big").alt = p.alt || `Photo ${current + 1} of ${photos.length}`;
+  $("big").alt = p.caption || `Photo ${current + 1} of ${photos.length}`;
   const d = $("download");
   d.href = REPO ? original(p.original) : `photos/web/${p.id}.${p.video ? "mp4" : "jpg"}`;
   d.download = p.original;
